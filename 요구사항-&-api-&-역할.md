@@ -31,7 +31,7 @@
 |---|-------|--------------|---------------|----------------------|
 |GET|/api/reviews||{reviews: [{id: number, title: string, rating: number, thumnailImage: string, userId: string}]}|리뷰 목록 조회|
 |GET|/api/reviews/{id}|{'id': number}|{id: number, title: string, contents: string, rating: number, price: number, images: string[], userId: string}|리뷰 상세 조회|
-|POST|/api/reviews|{title: string, contents: string, rating: number, price: number, images: string[]}|{id: number}|리뷰 등록|
+|POST|/api/reviews|{title: string, contents: string, rating: number, price: number, images: string[], userId: string}|{id: number}|리뷰 등록|
 
 
 
