@@ -18,7 +18,7 @@
 **user**
 
 
-|METHOD|URL|Request|Response|Description|
+|METHOD|URI|Request|Response|Description|
 |---|---|--------------|-----------------|-----------------------|
 |POST|/api/users/login|{'id': string, 'password': string}||로그인|
 |POST|/api/users|{'id': string, 'password': string}|{'accessToken: string'}|회원가입|
@@ -27,7 +27,7 @@
 **review**
 
 
-|METHOD|URL|Request|Response|Description|
+|METHOD|URI|Request|Response|Description|
 |---|-------|--------------|---------------|----------------------|
 |GET|/api/reviews||{reviews: [{id: number, title: string, rating: number, thumnailImage: string, userId: string}]}|리뷰 목록 조회|
 |GET|/api/reviews/{id}|{'id': number}|{id: number, title: string, contents: string, rating: number, price: number, images: string[], userId: string}|리뷰 상세 조회|
